@@ -7,7 +7,9 @@ struct DemoRoomsTVApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView().environment(store)
+            ContentView()
+            .environment(store)
+            .tint(.indigo)        // NUEVO
         }
     }
 }

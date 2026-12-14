@@ -26,8 +26,9 @@ struct ContentView: View {
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
-                        addIsVisible = true                                   } label: {
-                        Image(systemName: "plus")
+                        addIsVisible = true
+                    } label: {
+                        Image(systemName: "plus.circle.fill")
                     }
                 }
             }

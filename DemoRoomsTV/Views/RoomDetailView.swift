@@ -15,7 +15,10 @@ struct RoomDetailView: View {
             Image(systemName: "photo")
                 .resizable()
                 .aspectRatio(contentMode: .fit)
-            Text("\(current.capacity) people")
+                .padding(40)
+                .foregroundStyle(.secondary)
+                .frame(maxHeight: 250)
+            Label("\(current.capacity) people", systemImage: "person.2.fill")
                 .font(.title2)
             if current.hasVideo {
                 Image(systemName: "video.fill")
@@ -32,6 +35,8 @@ struct RoomDetailView: View {
                         .font(.headline)
                 }
             }
+            .buttonStyle(.borderedProminent)
+            .tint(current.isFavorite ? .gray : .yellow)
             .padding()
         }
         .navigationTitle("\(current.name)")
